@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="d283e435-66dd-4dfb-8fcb-04d0f681aff6">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="174"/>
+	<property name="ireport.y" value="78"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT * FROM tb_suratmasuk;]]>
+	</queryString>
+	<field name="id_suratmasuk" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="no_agenda" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nomor_surat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tanggal_surat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tanggal_terima" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="sumber_surat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="perihal" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="id_admin" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="id_klasifikasi" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="324" y="59" width="161" height="20" uuid="cca865d8-fd8e-45d6-8534-a5d79a021c85"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN SURAT MASUK]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="28" y="39" width="100" height="20" uuid="9027d30a-d548-4161-a402-68be7a98ae7f"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID Surat Masuk]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="128" y="39" width="100" height="20" uuid="1ca39ff3-1358-437e-82e9-185f1bc08994"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[No. Agenda]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="228" y="39" width="100" height="20" uuid="15b51ef1-ebf4-4232-9d4c-61d5f6cb088a"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[No. Surat]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="328" y="39" width="100" height="20" uuid="9ac74287-300d-485d-b5a8-b1c84042186a"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tgl Surat]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="428" y="39" width="100" height="20" uuid="c9a5177e-e573-4f58-9f0b-6fa9d070266d"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tgl Terima]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="528" y="39" width="75" height="20" uuid="e5b8672b-0fe4-4098-ac49-6f71d93838cb"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Sumber]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="603" y="39" width="100" height="20" uuid="599eed7f-5cf3-4f30-bdf5-c8a05b5aa063"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Perihal]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="703" y="39" width="100" height="20" uuid="a7fa3fc5-6d15-4e7d-a469-a9965208a5fa"/>
+				<textElement>
+					<font fontName="Times New Roman" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Klasifikasi]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="23" splitType="Stretch">
+			<textField>
+				<reportElement x="28" y="3" width="100" height="20" uuid="0a527189-2047-40f1-b2c3-d8525925dce6"/>
+				<textFieldExpression><![CDATA[$F{id_suratmasuk}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="603" y="3" width="100" height="20" uuid="9cd2911a-e4ac-4964-afba-0bbb041acf36"/>
+				<textFieldExpression><![CDATA[$F{perihal}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="128" y="3" width="100" height="20" uuid="fa6920b0-f6ee-4289-b65a-a904aaaf0917"/>
+				<textFieldExpression><![CDATA[$F{no_agenda}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="228" y="3" width="100" height="20" uuid="07f41c5c-6d79-4bc2-8254-d762588b5651"/>
+				<textFieldExpression><![CDATA[$F{nomor_surat}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="328" y="3" width="100" height="20" uuid="e494c317-4f70-49d4-b0f8-f678bdb21568"/>
+				<textFieldExpression><![CDATA[$F{tanggal_surat}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="428" y="3" width="100" height="20" uuid="ae24d2f9-fb06-45c7-82d1-3183986bd85f"/>
+				<textFieldExpression><![CDATA[$F{tanggal_terima}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="528" y="3" width="100" height="20" uuid="79604161-3de2-4db0-b3f2-d44add893225"/>
+				<textFieldExpression><![CDATA[$F{sumber_surat}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="703" y="3" width="100" height="20" uuid="2e4f49e6-b33a-4e6d-b5cc-8adbc9bfad56"/>
+				<textFieldExpression><![CDATA[$F{id_klasifikasi}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

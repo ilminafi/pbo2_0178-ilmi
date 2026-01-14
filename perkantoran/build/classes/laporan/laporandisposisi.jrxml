@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c554c1e6-6459-45e1-b95f-188cf0ec7936">
+	<property name="ireport.zoom" value="1.100000000000001"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="19"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT d.id_disposisi, s.nomor_surat, b.nama_bagian, d.catatan, d.tgl_disposisi, d.baca 
+FROM tb_disposisi d
+JOIN tb_suratmasuk s ON d.id_suratmasuk = s.id_suratmasuk
+JOIN tb_bagian b ON d.id_bagian = b.id_bagian]]>
+	</queryString>
+	<field name="id_disposisi" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nomor_surat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama_bagian" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="catatan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tgl_disposisi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="baca" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="204" y="59" width="148" height="20" uuid="4fdc2a0e-14fc-4f4e-9bd9-47cb98239e83"/>
+				<textElement textAlignment="Center">
+					<font fontName="Times New Roman" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN DISPOSISI]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="40" splitType="Stretch">
+			<staticText>
+				<reportElement x="18" y="20" width="100" height="20" uuid="aeda4751-6262-4634-b7ba-952579c41ac6"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID Disposisi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="118" y="20" width="100" height="20" uuid="43336431-4a3c-4db7-892a-7484a3398dd6"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nomer Surat]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="218" y="20" width="87" height="20" uuid="23c4f127-d936-4693-969d-dff61f3b9800"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama Bagian]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="305" y="20" width="87" height="20" uuid="6e146094-3b1f-4547-9828-e51d4da5b32f"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Catatan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="392" y="20" width="87" height="20" uuid="fd4da2b5-d99e-4c44-a7dc-63c4997626d7"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tanggal]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="18" y="10" width="100" height="20" uuid="f18b178b-ecc8-47bc-8f6a-c33aaa19f607"/>
+				<textFieldExpression><![CDATA[$F{id_disposisi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="305" y="10" width="87" height="20" uuid="5a13d554-fd26-487a-aa0a-de6563fea945"/>
+				<textFieldExpression><![CDATA[$F{catatan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="118" y="10" width="100" height="20" uuid="eede1c6a-23e9-4faa-a9bd-c1a06fb0a5f7"/>
+				<textFieldExpression><![CDATA[$F{nomor_surat}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="218" y="10" width="87" height="20" uuid="afa42b53-3720-4fba-a5be-ead30944a4a7"/>
+				<textFieldExpression><![CDATA[$F{nama_bagian}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="392" y="10" width="87" height="20" uuid="31b18410-3600-41fa-a195-49c6e1cedd30"/>
+				<textFieldExpression><![CDATA[$F{tgl_disposisi}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
